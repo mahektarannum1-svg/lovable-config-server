@@ -20,7 +20,7 @@ eureka:
     hostname: localhost
 
 jwt:
-  secretKey: asfd9asdfaoi]falkjl23u4oi5jlkjf98790890890ugojvakglsdfjn8yuh
+  secretKey: as9b7aodlbjfkluosfd789ujeklfnlsduf90b8ha908w74tuqijvlckajdl
 
 app:
   frontend:
