@@ -12,7 +12,7 @@ spring:
   ai:
     model.chat: openai
     openai:
-      api-key: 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
+      api-key: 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
       base-url: https://openrouter.ai/api
       chat:
         options:
