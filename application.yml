@@ -58,6 +58,7 @@ logging:
     org.apache.kafka.common: WARN
 
 ---
+
 spring:
   config:
     activate:
