@@ -15,3 +15,20 @@ stripe:
     secret: sk_test_51TraVXRsoOQFYn4hEQlVxOnDO1YMOdwioa3DEaWVanLfY3w3BMSSqL9rGhHwmvz6AOuPpQde4kLYJbgCU0p1xYPa002oget6D1
   webhook:
       secret: whsec_a7cf2683ec170aa85dc664a7180bb95782bd2cbb890357028354c7257524161d
+---  
+
+spring:
+  config:
+    activate:
+      on-profile: k8s
+  datasource:
+    url: jdbc:postgresql://pgvector.lovable-core.svc.cluster.local:5432/account_db
+    username: account_user
+    password: ${DB_PASSWORD}
+
+
+stripe:
+  api:
+    secret: ${STRIPE_API_KEY}
+  webhook:
+    secret: ${STRIPE_WEBHOOK_SECRET}
